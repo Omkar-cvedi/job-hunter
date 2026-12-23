@@ -1,284 +1,235 @@
-# 🎯 Daily Job Discovery & Profile Match Report — 2026-12-22
+# 🎯 Daily Job Discovery & Profile Match Report — 2026-12-23
 
 > **Candidate Profile:** Omkar Chaturvedi | Java Backend / SDE-1 (Spring Boot, MySQL, AWS)
-> **Run Time:** 22 Dec 2026, 11:57 AM IST | **Scan Window:** Last 24 Hours
+> **Run Time:** 23 Dec 2026, 11:44 AM IST | **Scan Window:** Last 24 Hours
 
 ## 📊 Summary Overview
 
 | Metric | Count |
 | :--- | :--- |
-| **Total 24h Postings Scanned** | `91` |
-| **Qualified Listings Found** | `61` |
-| **High Match (≥ 80%)** | `1` 🟢 |
-| **Moderate Match (60% - 79%)** | `6` 🟡 |
-| **Relevant Associate / Intern (50% - 59%)** | `11` 🔵 |
-| **Lesser Matched / Adjacent (< 50%)** | `43` ⚪ |
+| **Total 24h Postings Scanned** | `85` |
+| **Qualified Listings Found** | `47` |
+| **High Match (≥ 80%)** | `3` 🟢 |
+| **Moderate Match (60% - 79%)** | `7` 🟡 |
+| **Relevant Associate / Intern (50% - 59%)** | `5` 🔵 |
+| **Lesser Matched / Adjacent (< 50%)** | `32` ⚪ |
 
 ## ⚡ Quick Application Table
 
 | Match % | Role Title | Company | Location | Link |
 | :---: | :--- | :--- | :--- | :---: |
-| **🟢 80%** | Software Engineer – Java & Spring Boot | **iVoyant** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineer-%E2%80%93-java-spring-boot-at-ivoyant-4504421285) |
-| **🟡 71%** | Java Quarkus Developer | **Exavalu** | Kolkata, West Bengal, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/java-quarkus-developer-at-exavalu-4504444877) |
-| **🟡 70%** | Java cloud backend developer | **UST** | Trivandrum, Kerala, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/java-cloud-backend-developer-at-ust-4503157297) |
-| **🟡 67%** | Java Developer | Wealth Management Domain | **Talentmatics** | Chennai, Tamil Nadu, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/java-developer-wealth-management-domain-at-talentmatics-4504411912) |
-| **🟡 67%** | Back End Developer | **Xander Continental LLP** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/back-end-developer-at-xander-continental-llp-4504426106) |
-| **🟡 67%** | Back End Developer | **Xander Continental LLP** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/back-end-developer-at-xander-continental-llp-4504427052) |
-| **🟡 66%** | Junior Java Developer | **OwnThriveProner** | Chennai, Tamil Nadu, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/junior-java-developer-at-ownthriveproner-4504097991) |
-| **🔵 59%** | Back End Developer Intern | **Jobs4PanIndia** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/back-end-developer-intern-at-jobs4panindia-4504445852) |
-| **🔵 57%** | Java Backend Developer | **Accelon Consulting** | Pune District, Maharashtra, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/java-backend-developer-at-accelon-consulting-4505159120) |
-| **🔵 56%** | Software Engineer - JAVA | **Archer** | Chennai, Tamil Nadu, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineer-java-at-archer-4504434200) |
-| **🔵 54%** | SDE 2 - Java | **M2P Fintech** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/sde-2-java-at-m2p-fintech-4503150705) |
-| **🔵 54%** | Full Stack Developer Intern | **ThinkNovaa** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thinknovaa-4504454019) |
-| **🔵 53%** | Backend Developer Intern | **ThinkNovaa Pvt. Ltd.** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/backend-developer-intern-at-thinknovaa-pvt-ltd-4504435781) |
-| **🔵 51%** | Sr Developer | **Sonata Software** | Bangalore Rural, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/sr-developer-at-sonata-software-4492121374) |
-| **🔵 51%** | Sr Developer | **Sonata Software** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/sr-developer-at-sonata-software-4492285553) |
-| **🔵 51%** | Application Developer | **SHRIRAM GENERAL INSURANCE CO. LTD.** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/application-developer-at-shriram-general-insurance-co-ltd-4503168200) |
-| **🔵 50%** | Back End Developer | **Runmap Infotech Private Ltd.** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/back-end-developer-at-runmap-infotech-private-ltd-4505165591) |
-| **🔵 50%** | Software Developer | **OpenText** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-developer-at-opentext-4503167823) |
-| **⚪ 48%** | Full Stack Engineer | **Xander Continental LLP** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/full-stack-engineer-at-xander-continental-llp-4504414672) |
-| **⚪ 48%** | Intern (Software Engineer) | **Curriculum Associates** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/intern-software-engineer-at-curriculum-associates-4503108576) |
-| **⚪ 44%** | Backend Engineer (Java / .NET) | **ixigo** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/backend-engineer-java-net-at-ixigo-4505148795) |
-| **⚪ 41%** | Application Engineer - II AEP-BPM Complex Operations team PWTech | **Vanguard** | Hyderabad, Telangana, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/application-engineer-ii-aep-bpm-complex-operations-team-pwtech-at-vanguard-4504838208) |
-| **⚪ 41%** | Full Stack Web Developer Intern | **Dexterz Technology** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-at-dexterz-technology-4504444891) |
-| **⚪ 40%** | Full Stack Engineer (SDE 1) | **Drip Capital** | Mumbai Metropolitan Region | [Apply Now ↗](https://in.linkedin.com/jobs/view/full-stack-engineer-sde-1-at-drip-capital-4505174263) |
-| **⚪ 38%** | Full Stack Engineer Intern | **Stealth Startup** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/full-stack-engineer-intern-at-stealth-startup-4505165354) |
-| **⚪ 35%** | Junior Software Engineer | **Gini Talent** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/junior-software-engineer-at-gini-talent-4505157180) |
-| **⚪ 35%** | Application Developer-Cloud FullStack | **IBM** | Chennai, Tamil Nadu, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/application-developer-cloud-fullstack-at-ibm-4494510335) |
-| **⚪ 32%** | Software Engineer- Fresher Profiles 1-2 years | **PrivacySEK** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineer-fresher-profiles-1-2-years-at-privacysek-4503173126) |
-| **⚪ 32%** | Associate Software Engineer | **TalentRabbit** | Chennai, Tamil Nadu, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4502884987) |
-| **⚪ 32%** | Associate Software Engineer | **TalentRabbit** | Delhi, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4503100285) |
-| **⚪ 32%** | Software Engineer | **Lowe's India** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineer-at-lowe-s-india-4504442826) |
-| **⚪ 32%** | Associate Software Engineer | **TalentRabbit** | Hyderabad, Telangana, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4502887906) |
-| **⚪ 29%** | Artificial Intelligence Engineer Intern | **LamaxAI Technologies** | Kochi, Kerala, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/artificial-intelligence-engineer-intern-at-lamaxai-technologies-4504423737) |
-| **⚪ 28%** | Full Stack Developer | **JobSPhere** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/full-stack-developer-at-jobsphere-4504437354) |
-| **⚪ 27%** | MERN Stack Developer Intern | **UXDLAB** | Noida, Uttar Pradesh, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/mern-stack-developer-intern-at-uxdlab-4504435798) |
-| **⚪ 26%** | SDE 1 - Java | **M2P Fintech** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/sde-1-java-at-m2p-fintech-4503155797) |
-| **⚪ 25%** | Data and Applied Science Associate | **SAP** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/data-and-applied-science-associate-at-sap-4503181638) |
-| **⚪ 25%** | MuleSoft Developer+Java Programming( 1 to 2 Years) | **SRS Consulting Inc** | Hyderabad, Telangana, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/mulesoft-developer%2Bjava-programming-1-to-2-years-at-srs-consulting-inc-4505150205) |
-| **⚪ 25%** | Custom Software Engineer (Spring Boot, 2-4 yrs) | **Archer** | Pune Division, Maharashtra, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/custom-software-engineer-spring-boot-2-4-yrs-at-archer-4504433218) |
-| **⚪ 25%** | Software Engineer, Back End | **PayPal** | Chennai, Tamil Nadu, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineer-back-end-at-paypal-4505183387) |
-| **⚪ 25%** | Application Software Engineer 1 | **Oracle** | Chennai, Tamil Nadu, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/application-software-engineer-1-at-oracle-4503111639) |
-| **⚪ 25%** | Application Software Engineer 1 | **Oracle** | Trivandrum, Kerala, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/application-software-engineer-1-at-oracle-4503112647) |
-| **⚪ 25%** | .NET Developer | **SANeForce** | Chennai, Tamil Nadu, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/net-developer-at-saneforce-4504871966) |
-| **⚪ 25%** | Software Engineer [T500-31702] | **FM** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineer-t500-31702-at-fm-4505167687) |
-| **⚪ 25%** | Software Engineer, Back End | **PayPal** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineer-back-end-at-paypal-4505188242) |
-| **⚪ 25%** | AES - DE - Generative AI Application Developers | **Zensar Technologies** | Pune Division, Maharashtra, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/aes-de-generative-ai-application-developers-at-zensar-technologies-4504416818) |
-| **⚪ 25%** | Software Developer(AI) | **RecruitBots AI** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-developer-ai-at-recruitbots-ai-4504429366) |
-| **⚪ 25%** | Tech & Automation Associate | **Pixelo Digital** | Navi Mumbai, Maharashtra, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/tech-automation-associate-at-pixelo-digital-4502893516) |
-| **⚪ 25%** | Back End Developer Intern | **Jobs4PanIndia** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/back-end-developer-intern-at-jobs4panindia-4504425158) |
-| **⚪ 25%** | 🚀 Fullstack Developer Internship | PearlThoughts | Remote | **PearlThoughts** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/%F0%9F%9A%80-fullstack-developer-internship-pearlthoughts-remote-at-pearlthoughts-4502875886) |
-| **⚪ 25%** | Full Stack Web Developer Intern | **Dexterz Technology** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-at-dexterz-technology-4504414658) |
-| **⚪ 25%** | FULLSTACK WEB DEVELOPMENT INTERN | **Talent to Opportunity** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/fullstack-web-development-intern-at-talent-to-opportunity-4505151925) |
-| **⚪ 25%** | Software Engineer Intern | **biolab.run** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineer-intern-at-biolab-run-4504023637) |
-| **⚪ 25%** | AWS Cloud Intern | **F13 Technologies** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/aws-cloud-intern-at-f13-technologies-4503157253) |
-| **⚪ 25%** | Cost Based Internship | **KG CRM Solutions LLP - Zoho Authorized Partner** | Sahibzada Ajit Singh Nagar, Punjab, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/cost-based-internship-at-kg-crm-solutions-llp-zoho-authorized-partner-4503683552) |
-| **⚪ 25%** | Application Developer Intern | **ThinkNovaa** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/application-developer-intern-at-thinknovaa-4504453070) |
-| **⚪ 25%** | Solution Engineer Intern | 2027 Batch | **Nected** | Gurgaon, Haryana, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/solution-engineer-intern-2027-batch-at-nected-4504408989) |
-| **⚪ 25%** | Intern-Technology | **Emerson** | Noida, Uttar Pradesh, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/intern-technology-at-emerson-4505156164) |
-| **⚪ 25%** | Intern | **HARMAN India** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/intern-at-harman-india-4503191359) |
-| **⚪ 25%** | Summer Intern Technical-Engineering | 2027 | **Synopsys Inc** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/summer-intern-technical-engineering-2027-at-synopsys-inc-4505180494) |
-| **⚪ 25%** | Asset & Wealth Management - AM Controls & Data Governance - Associate - Bengaluru | **Goldman Sachs** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/asset-wealth-management-am-controls-data-governance-associate-bengaluru-at-goldman-sachs-4504456319) |
+| **🟢 84%** | Java Full Stack Developer-II | **UST** | Pune Division, Maharashtra, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/java-full-stack-developer-ii-at-ust-4503586989) |
+| **🟢 84%** | Java Full Stack Developer- II | **UST** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/java-full-stack-developer-ii-at-ust-4503805216) |
+| **🟢 80%** | Java Software Engineer | **TalentRabbit** | Chennai, Tamil Nadu, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/java-software-engineer-at-talentrabbit-4503501793) |
+| **🟡 70%** | Java Developer | **Hyntec** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/java-developer-at-hyntec-4503568419) |
+| **🟡 68%** | Analyst, Application Developer, Consumer Banking Group Technology | **DBS Bank** | Greater Hyderabad Area | [Apply Now ↗](https://in.linkedin.com/jobs/view/analyst-application-developer-consumer-banking-group-technology-at-dbs-bank-4505435262) |
+| **🟡 67%** | Back End Developer | **Xander Continental LLP** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/back-end-developer-at-xander-continental-llp-4504646317) |
+| **🟡 65%** | Software Engineer III - Java Backend, Kafka, Cassandra, Cloud (Consumer & Community Banking) | **Archer** | Hyderabad, Telangana, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineer-iii-java-backend-kafka-cassandra-cloud-consumer-community-banking-at-archer-4504652397) |
+| **🟡 65%** | Sr. Backend Engineer | **Prudential plc** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/sr-backend-engineer-at-prudential-plc-4505427054) |
+| **🟡 64%** | Software Engineering Professional | **BT Group** | Bengaluru South, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineering-professional-at-bt-group-4503595448) |
+| **🟡 64%** | Java Full Stack Developer | **Apexon** | Ahmedabad, Gujarat, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/java-full-stack-developer-at-apexon-4505901837) |
+| **🔵 59%** | Back End Developer Intern | **Jobs4PanIndia** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/back-end-developer-intern-at-jobs4panindia-4504669794) |
+| **🔵 55%** | Software Engineer | **EngRadar** | Pune Division, Maharashtra, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineer-at-engradar-4505612921) |
+| **🔵 55%** | Software Engineer | **DeepIntent** | Pune Division, Maharashtra, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineer-at-deepintent-4503535429) |
+| **🔵 53%** | Backend Developer Intern | **ThinkNovaa Pvt. Ltd.** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/backend-developer-intern-at-thinknovaa-pvt-ltd-4504653859) |
+| **🔵 50%** | Software Engineer III - Java | **JPMorganChase** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineer-iii-java-at-jpmorganchase-4505929481) |
+| **⚪ 46%** | Software Engineer - Core Java | **Quest Global** | Thiruvananthapuram, Kerala, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineer-core-java-at-quest-global-4504448647) |
+| **⚪ 46%** | Software Engineer - Core Java | **Quest Global** | Thiruvananthapuram, Kerala, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineer-core-java-at-quest-global-4504459315) |
+| **⚪ 45%** | Software Development Engineer Winter Internship | **7CodeArena** | Greater Patna Area | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-development-engineer-winter-internship-at-7codearena-4496421499) |
+| **⚪ 41%** | Full Stack Web Developer Intern | **Dexterz Technology** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-at-dexterz-technology-4504681316) |
+| **⚪ 38%** | Dev Intern | **Dumroo.ai | AI Ecosystem for Education** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/dev-intern-at-dumroo-ai-ai-ecosystem-for-education-4503535877) |
+| **⚪ 35%** | Application Developer Intern | **Jobs4PanIndia** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/application-developer-intern-at-jobs4panindia-4504686038) |
+| **⚪ 35%** | Application Developer Intern | **ThinkNovaa** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/application-developer-intern-at-thinknovaa-4504662480) |
+| **⚪ 35%** | Application Developer-Cloud FullStack | **IBM** | Chennai, Tamil Nadu, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/application-developer-cloud-fullstack-at-ibm-4494292874) |
+| **⚪ 32%** | Associate Software Engineer | **TalentRabbit** | Chennai, Tamil Nadu, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4503511373) |
+| **⚪ 32%** | Associate Software Engineer | **TalentRabbit** | Hyderabad, Telangana, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4503511383) |
+| **⚪ 32%** | Associate Software Engineer | **TalentRabbit** | Delhi, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4503500742) |
+| **⚪ 30%** | QA and DevOps Engineer (Internship) | **AssureNode** | Mumbai, Maharashtra, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/qa-and-devops-engineer-internship-at-assurenode-4503575994) |
+| **⚪ 28%** | Full Stack Developer | **JobSPhere** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/full-stack-developer-at-jobsphere-4504665262) |
+| **⚪ 25%** | SDE1 | **Olive Crypto Systems Pvt. Ltd.** | Hyderabad, Telangana, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/sde1-at-olive-crypto-systems-pvt-ltd-4504453627) |
+| **⚪ 25%** | Software Engineer | **PayPal** | Chennai, Tamil Nadu, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineer-at-paypal-4505481617) |
+| **⚪ 25%** | Trainee software Engineer | **Vayvora Technologies Private Limited** | Greater Hyderabad Area | [Apply Now ↗](https://in.linkedin.com/jobs/view/trainee-software-engineer-at-vayvora-technologies-private-limited-4503519132) |
+| **⚪ 25%** | Liferay Developer | **Lexiphoria Talent Solutions** | Chennai, Tamil Nadu, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/liferay-developer-at-lexiphoria-talent-solutions-4504652267) |
+| **⚪ 25%** | Application Developer-Java & Web Technologies | **IBM** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/application-developer-java-web-technologies-at-ibm-4487483212) |
+| **⚪ 25%** | Associate, Full-Stack Engineer | **BNY** | Pune/Pimpri-Chinchwad Area | [Apply Now ↗](https://in.linkedin.com/jobs/view/associate-full-stack-engineer-at-bny-4505925176) |
+| **⚪ 25%** | Full Stack Engineer | **Scoutit** | Hyderabad, Telangana, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/full-stack-engineer-at-scoutit-4504642762) |
+| **⚪ 25%** | Applications Development Intermediate Programmer Analyst | **Citi** | Chennai, Tamil Nadu, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/applications-development-intermediate-programmer-analyst-at-citi-4504683162) |
+| **⚪ 25%** | Associate Software Engineer - Flow Development | **Arm** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/associate-software-engineer-flow-development-at-arm-4496202782) |
+| **⚪ 25%** | IoT Developer | **LAPAK** | Indore, Madhya Pradesh, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/iot-developer-at-lapak-4503163749) |
+| **⚪ 25%** | Software Engineer Intern | **Groxifi** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/software-engineer-intern-at-groxifi-4504608226) |
+| **⚪ 25%** | Web Application Developer-Life Sciences-Winter Intern | **ASPIRE10X** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/web-application-developer-life-sciences-winter-intern-at-aspire10x-4503808234) |
+| **⚪ 25%** | Full Stack Developer Intern | **ThinkNovaa** | India | [Apply Now ↗](https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thinknovaa-4504653861) |
+| **⚪ 25%** | Intern | **Johnson Controls** | Pune/Pimpri-Chinchwad Area | [Apply Now ↗](https://in.linkedin.com/jobs/view/intern-at-johnson-controls-4503558214) |
+| **⚪ 25%** | Intern-IT | **Universal Electronics** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/intern-it-at-universal-electronics-4503583754) |
+| **⚪ 25%** | Machine Learning, AI Intern | **PayPal** | Chennai, Tamil Nadu, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/machine-learning-ai-intern-at-paypal-4505443021) |
+| **⚪ 25%** | Intern | **HARMAN India** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/intern-at-harman-india-4503501003) |
+| **⚪ 25%** | Machine Learning, AI Intern | **PayPal** | Bengaluru, Karnataka, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/machine-learning-ai-intern-at-paypal-4505425607) |
+| **⚪ 25%** | Applications Development Programmer Analyst | **Citi** | Pune Division, Maharashtra, India | [Apply Now ↗](https://in.linkedin.com/jobs/view/applications-development-programmer-analyst-at-citi-4504665882) |
 
 ---
 
 ## 🟢 High Match Opportunities (≥ 80%)
 
-### [Software Engineer – Java & Spring Boot](https://in.linkedin.com/jobs/view/software-engineer-%E2%80%93-java-spring-boot-at-ivoyant-4504421285) — **iVoyant**
-- **Profile Match:** `80%`
+### [Java Full Stack Developer-II](https://in.linkedin.com/jobs/view/java-full-stack-developer-ii-at-ust-4503586989) — **UST**
+- **Profile Match:** `84%`
+- **Location:** Pune Division, Maharashtra, India
+- **Posted:** 47 minutes ago
+- **Key Skills Matched:** `aws`, `java`, `jwt`, `microservices`, `rest api`
+- **Good-to-Have Skills:** `mysql`, `spring boot`, `spring security`
+- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/java-full-stack-developer-ii-at-ust-4503586989)
+
+### [Java Full Stack Developer- II](https://in.linkedin.com/jobs/view/java-full-stack-developer-ii-at-ust-4503805216) — **UST**
+- **Profile Match:** `84%`
 - **Location:** Bengaluru, Karnataka, India
-- **Posted:** 6 hours ago
-- **Key Skills Matched:** `java`, `microservices`, `spring boot`
-- **Good-to-Have Skills:** `jwt`, `mysql`, `rest api`, `spring security`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/software-engineer-%E2%80%93-java-spring-boot-at-ivoyant-4504421285)
+- **Posted:** 47 minutes ago
+- **Key Skills Matched:** `aws`, `java`, `jwt`, `microservices`, `rest api`
+- **Good-to-Have Skills:** `mysql`, `spring boot`, `spring security`
+- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/java-full-stack-developer-ii-at-ust-4503805216)
+
+### [Java Software Engineer](https://in.linkedin.com/jobs/view/java-software-engineer-at-talentrabbit-4503501793) — **TalentRabbit**
+- **Profile Match:** `80%`
+- **Location:** Chennai, Tamil Nadu, India
+- **Posted:** 20 hours ago
+- **Key Skills Matched:** `aws`, `java`, `microservices`, `mysql`, `rest api`, `spring boot`, `spring security`
+- **Good-to-Have Skills:** `jwt`
+- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/java-software-engineer-at-talentrabbit-4503501793)
 
 ## 🟡 Moderate Match Roles (60% - 79%)
 
-### [Java Quarkus Developer](https://in.linkedin.com/jobs/view/java-quarkus-developer-at-exavalu-4504444877) — **Exavalu**
-- **Profile Match:** `71%`
-- **Location:** Kolkata, West Bengal, India
-- **Posted:** 4 minutes ago
-- **Key Skills Matched:** `aws`, `java`, `jwt`, `microservices`, `spring boot`
-- **Good-to-Have Skills:** `mysql`, `rest api`, `spring security`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/java-quarkus-developer-at-exavalu-4504444877)
-
-### [Java cloud backend developer](https://in.linkedin.com/jobs/view/java-cloud-backend-developer-at-ust-4503157297) — **UST**
+### [Java Developer](https://in.linkedin.com/jobs/view/java-developer-at-hyntec-4503568419) — **Hyntec**
 - **Profile Match:** `70%`
-- **Location:** Trivandrum, Kerala, India
-- **Posted:** 7 hours ago
-- **Key Skills Matched:** `aws`, `java`, `microservices`, `mysql`, `rest api`, `spring boot`
-- **Good-to-Have Skills:** `jwt`, `spring security`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/java-cloud-backend-developer-at-ust-4503157297)
+- **Location:** India
+- **Posted:** 8 hours ago
+- **Key Skills Matched:** `java`, `mysql`, `spring boot`
+- **Good-to-Have Skills:** `aws`, `jwt`, `rest api`, `spring security`
+- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/java-developer-at-hyntec-4503568419)
 
-### [Java Developer | Wealth Management Domain](https://in.linkedin.com/jobs/view/java-developer-wealth-management-domain-at-talentmatics-4504411912) — **Talentmatics**
-- **Profile Match:** `67%`
-- **Location:** Chennai, Tamil Nadu, India
-- **Posted:** 5 hours ago
+### [Analyst, Application Developer, Consumer Banking Group Technology](https://in.linkedin.com/jobs/view/analyst-application-developer-consumer-banking-group-technology-at-dbs-bank-4505435262) — **DBS Bank**
+- **Profile Match:** `68%`
+- **Location:** Greater Hyderabad Area
+- **Posted:** 18 hours ago
 - **Key Skills Matched:** `java`, `microservices`, `spring boot`
 - **Good-to-Have Skills:** `jwt`, `mysql`, `rest api`, `spring security`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/java-developer-wealth-management-domain-at-talentmatics-4504411912)
+- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/analyst-application-developer-consumer-banking-group-technology-at-dbs-bank-4505435262)
 
-### [Back End Developer](https://in.linkedin.com/jobs/view/back-end-developer-at-xander-continental-llp-4504426106) — **Xander Continental LLP**
+### [Back End Developer](https://in.linkedin.com/jobs/view/back-end-developer-at-xander-continental-llp-4504646317) — **Xander Continental LLP**
 - **Profile Match:** `67%`
 - **Location:** India
 - **Posted:** 6 hours ago
 - **Key Skills Matched:** `aws`, `java`, `mysql`, `spring boot`
 - **Good-to-Have Skills:** `jwt`, `microservices`, `rest api`, `spring security`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/back-end-developer-at-xander-continental-llp-4504426106)
+- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/back-end-developer-at-xander-continental-llp-4504646317)
 
-### [Back End Developer](https://in.linkedin.com/jobs/view/back-end-developer-at-xander-continental-llp-4504427052) — **Xander Continental LLP**
-- **Profile Match:** `67%`
-- **Location:** India
-- **Posted:** 6 hours ago
-- **Key Skills Matched:** `aws`, `java`, `mysql`, `spring boot`
-- **Good-to-Have Skills:** `jwt`, `microservices`, `rest api`, `spring security`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/back-end-developer-at-xander-continental-llp-4504427052)
+### [Software Engineer III - Java Backend, Kafka, Cassandra, Cloud (Consumer & Community Banking)](https://in.linkedin.com/jobs/view/software-engineer-iii-java-backend-kafka-cassandra-cloud-consumer-community-banking-at-archer-4504652397) — **Archer**
+- **Profile Match:** `65%`
+- **Location:** Hyderabad, Telangana, India
+- **Posted:** 5 hours ago
+- **Key Skills Matched:** `java`, `microservices`
+- **Good-to-Have Skills:** `jwt`, `mysql`, `spring boot`, `spring security`
+- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/software-engineer-iii-java-backend-kafka-cassandra-cloud-consumer-community-banking-at-archer-4504652397)
 
-### [Junior Java Developer](https://in.linkedin.com/jobs/view/junior-java-developer-at-ownthriveproner-4504097991) — **OwnThriveProner**
-- **Profile Match:** `66%`
-- **Location:** Chennai, Tamil Nadu, India
-- **Posted:** 8 hours ago
-- **Key Skills Matched:** `java`, `spring boot`
+### [Sr. Backend Engineer](https://in.linkedin.com/jobs/view/sr-backend-engineer-at-prudential-plc-4505427054) — **Prudential plc**
+- **Profile Match:** `65%`
+- **Location:** Bengaluru, Karnataka, India
+- **Posted:** 19 hours ago
+- **Key Skills Matched:** `java`, `microservices`, `spring boot`
 - **Good-to-Have Skills:** `jwt`, `mysql`, `rest api`, `spring security`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/junior-java-developer-at-ownthriveproner-4504097991)
+- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/sr-backend-engineer-at-prudential-plc-4505427054)
+
+### [Software Engineering Professional](https://in.linkedin.com/jobs/view/software-engineering-professional-at-bt-group-4503595448) — **BT Group**
+- **Profile Match:** `64%`
+- **Location:** Bengaluru South, Karnataka, India
+- **Posted:** 1 hour ago
+- **Key Skills Matched:** `java`, `microservices`, `mysql`, `spring boot`
+- **Good-to-Have Skills:** `aws`, `jwt`, `rest api`, `spring security`
+- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/software-engineering-professional-at-bt-group-4503595448)
+
+### [Java Full Stack Developer](https://in.linkedin.com/jobs/view/java-full-stack-developer-at-apexon-4505901837) — **Apexon**
+- **Profile Match:** `64%`
+- **Location:** Ahmedabad, Gujarat, India
+- **Posted:** 3 hours ago
+- **Key Skills Matched:** `aws`, `java`, `microservices`, `rest api`, `spring boot`
+- **Good-to-Have Skills:** `jwt`, `mysql`, `spring security`
+- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/java-full-stack-developer-at-apexon-4505901837)
 
 ## 🔵 Associate & Intern Roles (50% - 59%)
 
-### [Back End Developer Intern](https://in.linkedin.com/jobs/view/back-end-developer-intern-at-jobs4panindia-4504445852) — **Jobs4PanIndia**
+### [Back End Developer Intern](https://in.linkedin.com/jobs/view/back-end-developer-intern-at-jobs4panindia-4504669794) — **Jobs4PanIndia**
 - **Profile Match:** `59%`
 - **Location:** India
-- **Posted:** 4 minutes ago
+- **Posted:** 20 minutes ago
 - **Key Skills Matched:** `java`, `spring boot`
 - **Good-to-Have Skills:** `jwt`, `mysql`, `rest api`, `spring security`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/back-end-developer-intern-at-jobs4panindia-4504445852)
+- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/back-end-developer-intern-at-jobs4panindia-4504669794)
 
-### [Java Backend Developer](https://in.linkedin.com/jobs/view/java-backend-developer-at-accelon-consulting-4505159120) — **Accelon Consulting**
-- **Profile Match:** `57%`
-- **Location:** Pune District, Maharashtra, India
+### [Software Engineer](https://in.linkedin.com/jobs/view/software-engineer-at-engradar-4505612921) — **EngRadar**
+- **Profile Match:** `55%`
+- **Location:** Pune Division, Maharashtra, India
 - **Posted:** 6 hours ago
-- **Key Skills Matched:** `aws`, `java`, `jwt`, `spring boot`
-- **Good-to-Have Skills:** `microservices`, `mysql`, `rest api`, `spring security`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/java-backend-developer-at-accelon-consulting-4505159120)
+- **Key Skills Matched:** `aws`, `java`, `mysql`, `rest api`, `spring boot`
+- **Good-to-Have Skills:** `jwt`, `microservices`, `spring security`
+- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/software-engineer-at-engradar-4505612921)
 
-### [Software Engineer - JAVA](https://in.linkedin.com/jobs/view/software-engineer-java-at-archer-4504434200) — **Archer**
-- **Profile Match:** `56%`
-- **Location:** Chennai, Tamil Nadu, India
-- **Posted:** 5 hours ago
-- **Key Skills Matched:** `java`, `microservices`, `rest api`, `spring boot`, `spring security`
-- **Good-to-Have Skills:** `aws`, `jwt`, `mysql`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/software-engineer-java-at-archer-4504434200)
+### [Software Engineer](https://in.linkedin.com/jobs/view/software-engineer-at-deepintent-4503535429) — **DeepIntent**
+- **Profile Match:** `55%`
+- **Location:** Pune Division, Maharashtra, India
+- **Posted:** 14 hours ago
+- **Key Skills Matched:** `aws`, `java`, `mysql`, `rest api`, `spring boot`
+- **Good-to-Have Skills:** `jwt`, `microservices`, `spring security`
+- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/software-engineer-at-deepintent-4503535429)
 
-### [SDE 2 - Java](https://in.linkedin.com/jobs/view/sde-2-java-at-m2p-fintech-4503150705) — **M2P Fintech**
-- **Profile Match:** `54%`
-- **Location:** Bengaluru, Karnataka, India
-- **Posted:** 6 hours ago
-- **Key Skills Matched:** `java`, `microservices`, `spring boot`, `spring security`
-- **Good-to-Have Skills:** `aws`, `jwt`, `mysql`, `rest api`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/sde-2-java-at-m2p-fintech-4503150705)
-
-### [Full Stack Developer Intern](https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thinknovaa-4504454019) — **ThinkNovaa**
-- **Profile Match:** `54%`
-- **Location:** India
-- **Posted:** 1 hour ago
-- **Key Skills Matched:** `java`, `mysql`, `spring boot`
-- **Good-to-Have Skills:** `aws`, `jwt`, `rest api`, `spring security`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thinknovaa-4504454019)
-
-### [Backend Developer Intern](https://in.linkedin.com/jobs/view/backend-developer-intern-at-thinknovaa-pvt-ltd-4504435781) — **ThinkNovaa Pvt. Ltd.**
+### [Backend Developer Intern](https://in.linkedin.com/jobs/view/backend-developer-intern-at-thinknovaa-pvt-ltd-4504653859) — **ThinkNovaa Pvt. Ltd.**
 - **Profile Match:** `53%`
 - **Location:** India
-- **Posted:** 1 hour ago
+- **Posted:** 2 hours ago
 - **Key Skills Matched:** `java`, `spring boot`
 - **Good-to-Have Skills:** `jwt`, `mysql`, `rest api`, `spring security`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/backend-developer-intern-at-thinknovaa-pvt-ltd-4504435781)
+- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/backend-developer-intern-at-thinknovaa-pvt-ltd-4504653859)
 
-### [Sr Developer](https://in.linkedin.com/jobs/view/sr-developer-at-sonata-software-4492121374) — **Sonata Software**
-- **Profile Match:** `51%`
-- **Location:** Bangalore Rural, Karnataka, India
-- **Posted:** 2 hours ago
-- **Key Skills Matched:** `aws`, `java`, `jwt`, `microservices`, `mysql`, `spring boot`, `spring security`
-- **Good-to-Have Skills:** `rest api`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/sr-developer-at-sonata-software-4492121374)
-
-### [Sr Developer](https://in.linkedin.com/jobs/view/sr-developer-at-sonata-software-4492285553) — **Sonata Software**
-- **Profile Match:** `51%`
-- **Location:** Bengaluru, Karnataka, India
-- **Posted:** 2 hours ago
-- **Key Skills Matched:** `aws`, `java`, `jwt`, `microservices`, `mysql`, `spring boot`, `spring security`
-- **Good-to-Have Skills:** `rest api`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/sr-developer-at-sonata-software-4492285553)
-
-### [Application Developer](https://in.linkedin.com/jobs/view/application-developer-at-shriram-general-insurance-co-ltd-4503168200) — **SHRIRAM GENERAL INSURANCE CO. LTD.**
-- **Profile Match:** `51%`
-- **Location:** India
-- **Posted:** 5 hours ago
-- **Key Skills Matched:** `aws`, `java`, `spring boot`
-- **Good-to-Have Skills:** `jwt`, `mysql`, `rest api`, `spring security`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/application-developer-at-shriram-general-insurance-co-ltd-4503168200)
-
-### [Back End Developer](https://in.linkedin.com/jobs/view/back-end-developer-at-runmap-infotech-private-ltd-4505165591) — **Runmap Infotech Private Ltd.**
+### [Software Engineer III - Java](https://in.linkedin.com/jobs/view/software-engineer-iii-java-at-jpmorganchase-4505929481) — **JPMorganChase**
 - **Profile Match:** `50%`
 - **Location:** Bengaluru, Karnataka, India
-- **Posted:** 2 hours ago
-- **Key Skills Matched:** `aws`, `java`, `microservices`, `spring boot`
+- **Posted:** 24 minutes ago
+- **Key Skills Matched:** `java`, `spring boot`
 - **Good-to-Have Skills:** `jwt`, `mysql`, `rest api`, `spring security`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/back-end-developer-at-runmap-infotech-private-ltd-4505165591)
-
-### [Software Developer](https://in.linkedin.com/jobs/view/software-developer-at-opentext-4503167823) — **OpenText**
-- **Profile Match:** `50%`
-- **Location:** Bengaluru, Karnataka, India
-- **Posted:** 1 hour ago
-- **Key Skills Matched:** `java`, `jwt`, `rest api`, `spring boot`
-- **Good-to-Have Skills:** `aws`, `microservices`, `mysql`, `spring security`
-- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/software-developer-at-opentext-4503167823)
+- **Direct Link:** [Open Application Link](https://in.linkedin.com/jobs/view/software-engineer-iii-java-at-jpmorganchase-4505929481)
 
 ## ⚪ Lesser Matched / Adjacent Roles (< 50%)
 
 > *Compact view for quick reference (Title, Company, Location & Direct Link):*
 
-* **48%** — [Full Stack Engineer](https://in.linkedin.com/jobs/view/full-stack-engineer-at-xander-continental-llp-4504414672) at **Xander Continental LLP** (India)
-* **48%** — [Intern (Software Engineer)](https://in.linkedin.com/jobs/view/intern-software-engineer-at-curriculum-associates-4503108576) at **Curriculum Associates** (Bengaluru, Karnataka, India)
-* **44%** — [Backend Engineer (Java / .NET)](https://in.linkedin.com/jobs/view/backend-engineer-java-net-at-ixigo-4505148795) at **ixigo** (Bengaluru, Karnataka, India)
-* **41%** — [Application Engineer - II AEP-BPM Complex Operations team PWTech](https://in.linkedin.com/jobs/view/application-engineer-ii-aep-bpm-complex-operations-team-pwtech-at-vanguard-4504838208) at **Vanguard** (Hyderabad, Telangana, India)
-* **41%** — [Full Stack Web Developer Intern](https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-at-dexterz-technology-4504444891) at **Dexterz Technology** (India)
-* **40%** — [Full Stack Engineer (SDE 1)](https://in.linkedin.com/jobs/view/full-stack-engineer-sde-1-at-drip-capital-4505174263) at **Drip Capital** (Mumbai Metropolitan Region)
-* **38%** — [Full Stack Engineer Intern](https://in.linkedin.com/jobs/view/full-stack-engineer-intern-at-stealth-startup-4505165354) at **Stealth Startup** (India)
-* **35%** — [Junior Software Engineer](https://in.linkedin.com/jobs/view/junior-software-engineer-at-gini-talent-4505157180) at **Gini Talent** (India)
-* **35%** — [Application Developer-Cloud FullStack](https://in.linkedin.com/jobs/view/application-developer-cloud-fullstack-at-ibm-4494510335) at **IBM** (Chennai, Tamil Nadu, India)
-* **32%** — [Software Engineer- Fresher Profiles 1-2 years](https://in.linkedin.com/jobs/view/software-engineer-fresher-profiles-1-2-years-at-privacysek-4503173126) at **PrivacySEK** (Bengaluru, Karnataka, India)
-* **32%** — [Associate Software Engineer](https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4502884987) at **TalentRabbit** (Chennai, Tamil Nadu, India)
-* **32%** — [Associate Software Engineer](https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4503100285) at **TalentRabbit** (Delhi, India)
-* **32%** — [Software Engineer](https://in.linkedin.com/jobs/view/software-engineer-at-lowe-s-india-4504442826) at **Lowe's India** (Bengaluru, Karnataka, India)
-* **32%** — [Associate Software Engineer](https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4502887906) at **TalentRabbit** (Hyderabad, Telangana, India)
-* **29%** — [Artificial Intelligence Engineer Intern](https://in.linkedin.com/jobs/view/artificial-intelligence-engineer-intern-at-lamaxai-technologies-4504423737) at **LamaxAI Technologies** (Kochi, Kerala, India)
-* **28%** — [Full Stack Developer](https://in.linkedin.com/jobs/view/full-stack-developer-at-jobsphere-4504437354) at **JobSPhere** (India)
-* **27%** — [MERN Stack Developer Intern](https://in.linkedin.com/jobs/view/mern-stack-developer-intern-at-uxdlab-4504435798) at **UXDLAB** (Noida, Uttar Pradesh, India)
-* **26%** — [SDE 1 - Java](https://in.linkedin.com/jobs/view/sde-1-java-at-m2p-fintech-4503155797) at **M2P Fintech** (Bengaluru, Karnataka, India)
-* **25%** — [Data and Applied Science Associate](https://in.linkedin.com/jobs/view/data-and-applied-science-associate-at-sap-4503181638) at **SAP** (Bengaluru, Karnataka, India)
-* **25%** — [MuleSoft Developer+Java Programming( 1 to 2 Years)](https://in.linkedin.com/jobs/view/mulesoft-developer%2Bjava-programming-1-to-2-years-at-srs-consulting-inc-4505150205) at **SRS Consulting Inc** (Hyderabad, Telangana, India)
-* **25%** — [Custom Software Engineer (Spring Boot, 2-4 yrs)](https://in.linkedin.com/jobs/view/custom-software-engineer-spring-boot-2-4-yrs-at-archer-4504433218) at **Archer** (Pune Division, Maharashtra, India)
-* **25%** — [Software Engineer, Back End](https://in.linkedin.com/jobs/view/software-engineer-back-end-at-paypal-4505183387) at **PayPal** (Chennai, Tamil Nadu, India)
-* **25%** — [Application Software Engineer 1](https://in.linkedin.com/jobs/view/application-software-engineer-1-at-oracle-4503111639) at **Oracle** (Chennai, Tamil Nadu, India)
-* **25%** — [Application Software Engineer 1](https://in.linkedin.com/jobs/view/application-software-engineer-1-at-oracle-4503112647) at **Oracle** (Trivandrum, Kerala, India)
-* **25%** — [.NET Developer](https://in.linkedin.com/jobs/view/net-developer-at-saneforce-4504871966) at **SANeForce** (Chennai, Tamil Nadu, India)
-* **25%** — [Software Engineer [T500-31702]](https://in.linkedin.com/jobs/view/software-engineer-t500-31702-at-fm-4505167687) at **FM** (Bengaluru, Karnataka, India)
-* **25%** — [Software Engineer, Back End](https://in.linkedin.com/jobs/view/software-engineer-back-end-at-paypal-4505188242) at **PayPal** (Bengaluru, Karnataka, India)
-* **25%** — [AES - DE - Generative AI Application Developers](https://in.linkedin.com/jobs/view/aes-de-generative-ai-application-developers-at-zensar-technologies-4504416818) at **Zensar Technologies** (Pune Division, Maharashtra, India)
-* **25%** — [Software Developer(AI)](https://in.linkedin.com/jobs/view/software-developer-ai-at-recruitbots-ai-4504429366) at **RecruitBots AI** (India)
-* **25%** — [Tech & Automation Associate](https://in.linkedin.com/jobs/view/tech-automation-associate-at-pixelo-digital-4502893516) at **Pixelo Digital** (Navi Mumbai, Maharashtra, India)
-* **25%** — [Back End Developer Intern](https://in.linkedin.com/jobs/view/back-end-developer-intern-at-jobs4panindia-4504425158) at **Jobs4PanIndia** (India)
-* **25%** — [🚀 Fullstack Developer Internship | PearlThoughts | Remote](https://in.linkedin.com/jobs/view/%F0%9F%9A%80-fullstack-developer-internship-pearlthoughts-remote-at-pearlthoughts-4502875886) at **PearlThoughts** (India)
-* **25%** — [Full Stack Web Developer Intern](https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-at-dexterz-technology-4504414658) at **Dexterz Technology** (India)
-* **25%** — [FULLSTACK WEB DEVELOPMENT INTERN](https://in.linkedin.com/jobs/view/fullstack-web-development-intern-at-talent-to-opportunity-4505151925) at **Talent to Opportunity** (India)
-* **25%** — [Software Engineer Intern](https://in.linkedin.com/jobs/view/software-engineer-intern-at-biolab-run-4504023637) at **biolab.run** (India)
-* **25%** — [AWS Cloud Intern](https://in.linkedin.com/jobs/view/aws-cloud-intern-at-f13-technologies-4503157253) at **F13 Technologies** (India)
-* **25%** — [Cost Based Internship](https://in.linkedin.com/jobs/view/cost-based-internship-at-kg-crm-solutions-llp-zoho-authorized-partner-4503683552) at **KG CRM Solutions LLP - Zoho Authorized Partner** (Sahibzada Ajit Singh Nagar, Punjab, India)
-* **25%** — [Application Developer Intern](https://in.linkedin.com/jobs/view/application-developer-intern-at-thinknovaa-4504453070) at **ThinkNovaa** (India)
-* **25%** — [Solution Engineer Intern | 2027 Batch](https://in.linkedin.com/jobs/view/solution-engineer-intern-2027-batch-at-nected-4504408989) at **Nected** (Gurgaon, Haryana, India)
-* **25%** — [Intern-Technology](https://in.linkedin.com/jobs/view/intern-technology-at-emerson-4505156164) at **Emerson** (Noida, Uttar Pradesh, India)
-* **25%** — [Intern](https://in.linkedin.com/jobs/view/intern-at-harman-india-4503191359) at **HARMAN India** (Bengaluru, Karnataka, India)
-* **25%** — [Summer Intern Technical-Engineering | 2027](https://in.linkedin.com/jobs/view/summer-intern-technical-engineering-2027-at-synopsys-inc-4505180494) at **Synopsys Inc** (Bengaluru, Karnataka, India)
-* **25%** — [Asset & Wealth Management - AM Controls & Data Governance - Associate - Bengaluru](https://in.linkedin.com/jobs/view/asset-wealth-management-am-controls-data-governance-associate-bengaluru-at-goldman-sachs-4504456319) at **Goldman Sachs** (Bengaluru, Karnataka, India)
+* **46%** — [Software Engineer - Core Java](https://in.linkedin.com/jobs/view/software-engineer-core-java-at-quest-global-4504448647) at **Quest Global** (Thiruvananthapuram, Kerala, India)
+* **46%** — [Software Engineer - Core Java](https://in.linkedin.com/jobs/view/software-engineer-core-java-at-quest-global-4504459315) at **Quest Global** (Thiruvananthapuram, Kerala, India)
+* **45%** — [Software Development Engineer Winter Internship](https://in.linkedin.com/jobs/view/software-development-engineer-winter-internship-at-7codearena-4496421499) at **7CodeArena** (Greater Patna Area)
+* **41%** — [Full Stack Web Developer Intern](https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-at-dexterz-technology-4504681316) at **Dexterz Technology** (India)
+* **38%** — [Dev Intern](https://in.linkedin.com/jobs/view/dev-intern-at-dumroo-ai-ai-ecosystem-for-education-4503535877) at **Dumroo.ai | AI Ecosystem for Education** (India)
+* **35%** — [Application Developer Intern](https://in.linkedin.com/jobs/view/application-developer-intern-at-jobs4panindia-4504686038) at **Jobs4PanIndia** (India)
+* **35%** — [Application Developer Intern](https://in.linkedin.com/jobs/view/application-developer-intern-at-thinknovaa-4504662480) at **ThinkNovaa** (India)
+* **35%** — [Application Developer-Cloud FullStack](https://in.linkedin.com/jobs/view/application-developer-cloud-fullstack-at-ibm-4494292874) at **IBM** (Chennai, Tamil Nadu, India)
+* **32%** — [Associate Software Engineer](https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4503511373) at **TalentRabbit** (Chennai, Tamil Nadu, India)
+* **32%** — [Associate Software Engineer](https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4503511383) at **TalentRabbit** (Hyderabad, Telangana, India)
+* **32%** — [Associate Software Engineer](https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4503500742) at **TalentRabbit** (Delhi, India)
+* **30%** — [QA and DevOps Engineer (Internship)](https://in.linkedin.com/jobs/view/qa-and-devops-engineer-internship-at-assurenode-4503575994) at **AssureNode** (Mumbai, Maharashtra, India)
+* **28%** — [Full Stack Developer](https://in.linkedin.com/jobs/view/full-stack-developer-at-jobsphere-4504665262) at **JobSPhere** (India)
+* **25%** — [SDE1](https://in.linkedin.com/jobs/view/sde1-at-olive-crypto-systems-pvt-ltd-4504453627) at **Olive Crypto Systems Pvt. Ltd.** (Hyderabad, Telangana, India)
+* **25%** — [Software Engineer](https://in.linkedin.com/jobs/view/software-engineer-at-paypal-4505481617) at **PayPal** (Chennai, Tamil Nadu, India)
+* **25%** — [Trainee software Engineer](https://in.linkedin.com/jobs/view/trainee-software-engineer-at-vayvora-technologies-private-limited-4503519132) at **Vayvora Technologies Private Limited** (Greater Hyderabad Area)
+* **25%** — [Liferay Developer](https://in.linkedin.com/jobs/view/liferay-developer-at-lexiphoria-talent-solutions-4504652267) at **Lexiphoria Talent Solutions** (Chennai, Tamil Nadu, India)
+* **25%** — [Application Developer-Java & Web Technologies](https://in.linkedin.com/jobs/view/application-developer-java-web-technologies-at-ibm-4487483212) at **IBM** (Bengaluru, Karnataka, India)
+* **25%** — [Associate, Full-Stack Engineer](https://in.linkedin.com/jobs/view/associate-full-stack-engineer-at-bny-4505925176) at **BNY** (Pune/Pimpri-Chinchwad Area)
+* **25%** — [Full Stack Engineer](https://in.linkedin.com/jobs/view/full-stack-engineer-at-scoutit-4504642762) at **Scoutit** (Hyderabad, Telangana, India)
+* **25%** — [Applications Development Intermediate Programmer Analyst](https://in.linkedin.com/jobs/view/applications-development-intermediate-programmer-analyst-at-citi-4504683162) at **Citi** (Chennai, Tamil Nadu, India)
+* **25%** — [Associate Software Engineer - Flow Development](https://in.linkedin.com/jobs/view/associate-software-engineer-flow-development-at-arm-4496202782) at **Arm** (Bengaluru, Karnataka, India)
+* **25%** — [IoT Developer](https://in.linkedin.com/jobs/view/iot-developer-at-lapak-4503163749) at **LAPAK** (Indore, Madhya Pradesh, India)
+* **25%** — [Software Engineer Intern](https://in.linkedin.com/jobs/view/software-engineer-intern-at-groxifi-4504608226) at **Groxifi** (India)
+* **25%** — [Web Application Developer-Life Sciences-Winter Intern](https://in.linkedin.com/jobs/view/web-application-developer-life-sciences-winter-intern-at-aspire10x-4503808234) at **ASPIRE10X** (India)
+* **25%** — [Full Stack Developer Intern](https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thinknovaa-4504653861) at **ThinkNovaa** (India)
+* **25%** — [Intern](https://in.linkedin.com/jobs/view/intern-at-johnson-controls-4503558214) at **Johnson Controls** (Pune/Pimpri-Chinchwad Area)
+* **25%** — [Intern-IT](https://in.linkedin.com/jobs/view/intern-it-at-universal-electronics-4503583754) at **Universal Electronics** (Bengaluru, Karnataka, India)
+* **25%** — [Machine Learning, AI Intern](https://in.linkedin.com/jobs/view/machine-learning-ai-intern-at-paypal-4505443021) at **PayPal** (Chennai, Tamil Nadu, India)
+* **25%** — [Intern](https://in.linkedin.com/jobs/view/intern-at-harman-india-4503501003) at **HARMAN India** (Bengaluru, Karnataka, India)
+* **25%** — [Machine Learning, AI Intern](https://in.linkedin.com/jobs/view/machine-learning-ai-intern-at-paypal-4505425607) at **PayPal** (Bengaluru, Karnataka, India)
+* **25%** — [Applications Development Programmer Analyst](https://in.linkedin.com/jobs/view/applications-development-programmer-analyst-at-citi-4504665882) at **Citi** (Pune Division, Maharashtra, India)
 
 
 
